@@ -1,1 +1,15 @@
-Welcome to the Tutorial_Nicole wiki!
+The wiki of this repository will serve as a place where you can go to get some general knowledge about this project. You can expect to find answers to the following questions:
+
+What is the purpose of this project?
+Who is this project for?
+How can I use this project to learn object-oriented programming and python?
+These are some of the things that you will be able to find answers for in the Wiki pages. You will also learn about GitHub, Visual Studio, and other tools and technologies that we will be using, like Sourcetree.
+
+I would suggest looking at some of the documents in the Wiki before you do anything else. This will give you the opportunity to get an overview of the project. This will help you to get your system ready to work on this project and will most definitely save you some time and pain making sure that it is easy for you to get started. This is the order that I suggest if you are new to programming and have no idea of what you are doing and only found this tutorial thanks to a friend sharing it with you or by pure luck:
+
+Project Overview
+What is GitHub?
+System Setup
+What is Visual Studio Code?
+What is Sourcetree?
+My first project
