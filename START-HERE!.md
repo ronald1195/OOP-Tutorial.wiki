@@ -2,7 +2,7 @@
 
 The wiki of this repository will serve as a place where you can go to get some general knowledge about this project. You can expect to find answers to the following questions:
 
-* What is the purpose of this project?.
+* What is the purpose of this project?
 * Who is this project for?
 * How can I use this project to learn object-oriented programming and python?
 
