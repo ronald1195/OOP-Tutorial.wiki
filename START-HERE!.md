@@ -1,4 +1,4 @@
-Welcome to the Tutorial_Nicole wiki!
+##Welcome to the Tutorial_Nicole wiki!
 
 The wiki of this repository will serve as a place where you can go to get some general knowledge about this project. You can expect to find answers to the following questions:
 
