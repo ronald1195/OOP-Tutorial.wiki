@@ -15,7 +15,10 @@ To get the most out of this tutorial follow the following order. I am structurin
 * [Basic Python Syntax]()
 * [Your first program]()
 
-### Lesson #2 - Loops
+### Lesson #2 - If Statements
+
+
+### Lesson #3 - Loops
 
 * [For loops]()
 * [Foreach loops]()
