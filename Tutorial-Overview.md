@@ -1,0 +1,1 @@
+To get the most out of this tutorial follow the following order. I am structuring this tutorial so you can skip some parts if they happen to be too trivial for some of you. 
