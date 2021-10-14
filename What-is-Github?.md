@@ -14,5 +14,5 @@ Well, GitHub solves this problem! When we talk about "version control" we are ta
 
 So why is all of this important? GitHub, Bitbucket, and other names like these will be part of your daily life if you are a programmer. It is good to start getting used to how they work and how to use applications like Sourcetree to keep track of your repositories and branches in an efficient and clean way. Also, this is a constantly evolving tutorial that will keep getting content added, content that you can keep adding to your library if you so desire and GitHub allows you to do this in a few simple steps. 
 
-For now ... I think this is good enough. I will tell you how to get started with GitHub and Sourcetree in another wiki page. 
+Great, you made it to this point and I think this is good enough for now. I will tell you how to get started with GitHub and Sourcetree on another [wiki page](https://github.com/ronald1195/Tutorial_Nicole/wiki/Let's-get-started!). 
 
