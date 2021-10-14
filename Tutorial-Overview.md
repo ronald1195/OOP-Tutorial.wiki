@@ -16,3 +16,6 @@ To get the most out of this tutorial follow the following order. I am structurin
 * [Your first program]()
 
 ### Lesson #2 - Loops
+
+* [For loops]()
+* [While loops]()
