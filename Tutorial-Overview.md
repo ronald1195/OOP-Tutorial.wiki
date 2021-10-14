@@ -8,4 +8,11 @@ To get the most out of this tutorial follow the following order. I am structurin
 
 ## Lessons
 
-### Lesson #1
+### Lesson #1 - The Basics
+
+* [Variables]()
+* [Control Structures]()
+* [Basic Python Syntax]()
+* [Your first program]()
+
+### Lesson #2 - Loops
