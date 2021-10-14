@@ -16,3 +16,4 @@ So why is all of this important? GitHub, Bitbucket, and other names like these w
 
 Great, you made it to this point and I think this is good enough for now. I will tell you how to get started with GitHub and Sourcetree on another [wiki page](https://github.com/ronald1195/Tutorial_Nicole/wiki/Let's-get-started!). 
 
+`If you want to learn more about GitHub and all the cool things you can do with it visit the official [GitHub documentation](https://guides.github.com/activities/hello-world/#what). `
