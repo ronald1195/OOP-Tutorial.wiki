@@ -18,4 +18,10 @@ To get the most out of this tutorial follow the following order. I am structurin
 ### Lesson #2 - Loops
 
 * [For loops]()
+# [Foreach loops]()
 * [While loops]()
+* [Do While loops]()
+
+#### Advance Topics
+
+* [Recursion]()
