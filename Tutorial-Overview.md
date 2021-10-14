@@ -5,3 +5,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 * [Wiki Home](https://github.com/ronald1195/Tutorial_Nicole/wiki)
 * [What is GitHub?](https://github.com/ronald1195/Tutorial_Nicole/wiki/What-is-Github%3F)
 * [System Setup]()
+
+## Lessons
+
+### Lesson #1
