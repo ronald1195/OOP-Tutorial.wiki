@@ -1,0 +1,1 @@
+If you want to learn more about GitHub and all the cool things you can do with it visit the official [GitHub documentation](https://guides.github.com/activities/hello-world/#what). 
