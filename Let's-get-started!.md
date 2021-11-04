@@ -1,7 +1,7 @@
 # System Setup
 
 ## GitHub
-Create a GitHub account. I won't go into too much detail on how to create a GitHub account since this is very simple but if you want to understand more in-depth how to get started with your own repositories read [this guide.](https://guides.github.com/activities/hello-world/)
+Create a GitHub account. I won't go into too much detail on how to create a GitHub account since this is very simple but if you want to understand more in-depth how to get started with your repositories read [this guide.](https://guides.github.com/activities/hello-world/)
 
 Once you have your own GitHub account we need to make sure you get a copy of the project.
 
@@ -13,11 +13,29 @@ Once you have your own GitHub account we need to make sure you get a copy of the
 
 ![fork](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/fork.png)
 
+THAT IS IT! Now you will have a copy of the repo in your account. The changes that you make there are not going to affect the original repository so feel free to go crazy! Test things, break it, fix it, experiment, that is the whole purpose of this tutorial anyway.
+
 ## Sourcetree
 Download Sourcetree from the official source [here.](https://www.sourcetreeapp.com)
 
-Once the software is downloaded and installed in your computer:
+Once the software is downloaded and installed on your computer:
 
 1. Go to Preferences
 
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/preferences.png) 
 
+2. Go to Accounts and click Add
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/add%20account.png)
+
+3. Sign in to your GitHub account. 
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/sign%20in.png)
+
+Sometimes you might have issues connecting Sourcetree and GitHub so to prevent these you will need to add the SSH key from Sourcetree into your GitHub account. 
+
+4. Copy SSH key into your clipboard
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/SSH.png)
+
+5. In your GitHub account go to Settings -> SSH and GPC keys -> New SSH key.
+
+Here name your keys something like "Sourcetree ssh key" or whatever you want and paste the key. Save the key.
