@@ -8,7 +8,7 @@ These are some of the things that you will be able to find answers for in the Wi
 
 I would suggest looking at some of the documents in the Wiki before you do anything else. This will give you the opportunity to get an overview of the project. This will help you to get your system ready to work on this project and will most definitely save you some time and pain making sure that it is easy for you to get started. This is the order that I suggest if you are new to programming and have no idea of what you are doing and only found this tutorial thanks to a friend sharing it with you or by pure luck:
 
-1. Project Overview
+1. Project Overview [Link][]
 2. What is GitHub?
 3. System Setup
 4. What is Visual Studio Code?
