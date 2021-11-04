@@ -10,6 +10,7 @@ Once you have your own GitHub account we need to make sure you get a copy of the
 ![repo search](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/repo%20search.png)
 
 2. Fork the project. This will create a copy of this project into your account and you will be able to work on this copy without altering the original version of the project. 
+
 ![fork](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/fork.png)
 
 ## Sourcetree
