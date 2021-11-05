@@ -34,7 +34,7 @@ Once the software is downloaded and installed on your computer:
 
 Sometimes you might have issues connecting Sourcetree and GitHub so to prevent these you will need to add the SSH key from Sourcetree into your GitHub account. 
 
-4. Copy SSH key into your clipboard
+4. Copy SSH key into your clipboard.
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/SSH.png)
 
@@ -45,3 +45,11 @@ If for some reason you need to create a new SSH key (ex. You are using multiple 
 5. In your GitHub account go to Settings -> SSH and GPC keys -> New SSH key.
 
 Here name your keys something like "Sourcetree ssh key" or whatever you want and paste the key. Save the key.
+
+
+6. Add a new remote repository using Sourcetree.
+
+
+7. Verify that you can make changes using Sourcetree
+
+Make any insignificant change in any file of the project. 
