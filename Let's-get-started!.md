@@ -25,9 +25,11 @@ Once the software is downloaded and installed on your computer:
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/preferences.png) 
 
 2. Go to Accounts and click Add
+
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/add%20account.png)
 
 3. Sign in to your GitHub account. 
+
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/sign%20in.png)
 
 Sometimes you might have issues connecting Sourcetree and GitHub so to prevent these you will need to add the SSH key from Sourcetree into your GitHub account. 
@@ -35,6 +37,9 @@ Sometimes you might have issues connecting Sourcetree and GitHub so to prevent t
 4. Copy SSH key into your clipboard
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/SSH.png)
+
+NOTE!
+If for some reason you need to create a new SSH key (ex. You are using multiple GitHub accounts on Sourcetree) you want to create a new SSH key holding the ALT button when you are in this window. This will change the 'Copy to clipboard' button to 'Generate key'. Then you can copy this newly created key to your GitHub account.
 
 5. In your GitHub account go to Settings -> SSH and GPC keys -> New SSH key.
 
