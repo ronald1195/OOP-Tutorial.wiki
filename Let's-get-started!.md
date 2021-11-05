@@ -38,7 +38,7 @@ Sometimes you might have issues connecting Sourcetree and GitHub so to prevent t
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/SSH.png)
 
-NOTE!
+:warning: ** WARNING **
 If for some reason you need to create a new SSH key (ex. You are using multiple GitHub accounts on Sourcetree) you want to create a new SSH key holding the ALT button when you are in this window. This will change the 'Copy to clipboard' button to 'Generate key'. Then you can copy this newly created key to your GitHub account.
 
 5. In your GitHub account go to Settings -> SSH and GPC keys -> New SSH key.
