@@ -46,9 +46,20 @@ If for some reason you need to create a new SSH key (ex. You are using multiple 
 
 Here name your keys something like "Sourcetree ssh key" or whatever you want and paste the key. Save the key.
 
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/add%20ssh%20key.png)
 
 6. Add a new remote repository using Sourcetree.
 
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/clone%20from%20url.png)
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/clone%20repo.png)
+
+The Repository's URL can be found in the main tab of your repository on GitHub.
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/repo%20url.png)
+
+Once you have done this and name your remote and set a location for it somewhere in your system (I recommend creating a dedicated folder for your GitHub Projects), you should be able to see your new remote on Sourcetree.
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/new%20remote.png)
 
 7. Verify that you can make changes using Sourcetree
 
