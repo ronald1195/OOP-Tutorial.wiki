@@ -61,7 +61,7 @@ Once you have done this and name your remote and set a location for it somewhere
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/new%20remote.png)
 
-7. Checkout to your working branch. 
+7. "Checkout" to your working branch. 
 
 Checkout is a Git command. Checkout is used to move from one branch to the other in your working directory. Each branch will contain a version of the code you are working on so working on separate branches allow you to work on separate and different versions of an application. 
 
@@ -69,10 +69,12 @@ You can checkout to different branches using Sourcetree. Right-click in the remo
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/checkout.png)
 
-You will see that this creates a local branch in your system. You can change the name of the local branch but in this case it is not necessary. 
+You will see that this creates a local branch in your system. You can change the name of the local branch but in this case, it is not necessary. 
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/checkout%20main.png)
 
-7. Verify that you can make changes using Sourcetree
+You will see the new branch or branches in the "Branches" section of Sourcetree. For this project, you will only need the main branch. If there are other branches these are just to allow the author of this tutorial to work freely on this project while it is not complete and give you access to its finished contents via main. 
+
+8. Verify that you can make changes using Sourcetree ( YOU WILL NEED VS CODE FOR THIS)
 
 Make any insignificant change in any file of the project. 
