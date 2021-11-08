@@ -33,5 +33,5 @@ On that same note, you would be wondering who am I, the writer of this tutorial.
 
 Although this series of tutorials is going to teach you cool things, it will not teach you a lot of the technical knowledge that I learned in college. I believe that knowledge to be of great value and I will suggest you do receive formal college-level education to get all of this knowledge but after doing that myself I always wished I had easy access to some knowledge to give me a headstart in programming to make college easy and allow me to focus on more technical and theoretical things like algorithms, discrete mathematics, and low-level computing and electrical engineering knowledge. So here I am... giving it to you, for free. 
 
-I believe that by doing this I will be giving back some of the good that I've received from others. Now go, learn and change the world. YOU GOT THIS.
+I believe that by doing this I will be giving back some of the good that I've received from others. Now go, learn and change the world. *YOU GOT THIS*.
 
