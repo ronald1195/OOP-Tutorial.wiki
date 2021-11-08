@@ -4,7 +4,9 @@ To get the most out of this tutorial follow the following order. I am structurin
 
 * [Wiki Home](https://github.com/ronald1195/Tutorial_Nicole/wiki)
 * [What is GitHub?](https://github.com/ronald1195/Tutorial_Nicole/wiki/What-is-Github%3F)
-* [System Setup]()
+* [What is VS Code?]()
+* [What is Sourcetree?]()
+* [System Setup](https://github.com/ronald1195/OOP-Tutorial/wiki/System-Setup)
 
 ## Lessons
 
