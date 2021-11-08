@@ -92,4 +92,21 @@ Another way is to open the entire folder where this project is contained. You mi
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/python%20extension.png)
 
-Make any insignificant change in any file of the project. 
+Make any insignificant change in any file of the project. Open any python file in the project (perhaps Lesson1.py). Press enter on an empty line or make any other kind of insignificant change and save the file.
+
+If you go to Sourcetree you will now see that the commit button shows pending changes. 
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/pending%20commits.png)
+
+After reviewing the changes done to the project file, commit your changes.It is not necessary to add a comment when you commit changes but it is good to start developing the skill of summarizing your changes and adding notes to the commits to make it easier for both you and your team to understand the changes made at specific points of the development cycle.
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/commit%20message.png)
+
+When you are ready, push the local changes you made to the remote repository. Make sure that you are pushing changes to the correct remote branch. If you made changes to main push to main. 
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/push.png)
+
+If your push is successful then you will simply get redirected to the main page in Sourcetree. If any errors are shown then you will need to read the error message and see if there is any indication of what happened. If you get errors at this point it will most likely mean that Sourcetree is not correctly connected to your Github account.  
+
+Feel free to reach out if you can't fix the errors you encounter. 
+
