@@ -1,5 +1,13 @@
 # System Setup
 
+## Visual Studio Code
+
+Download the VS Code app from the official source [here.](https://code.visualstudio.com)
+Do all the default settings when you are installing the software.
+
+Opening projects and workspaces are simple tasks, but they will still be explained later in this tutorial. 
+
+
 ## GitHub
 Create a GitHub account. I won't go into too much detail on how to create a GitHub account since this is very simple but if you want to understand more in-depth how to get started with your repositories read [this guide.](https://guides.github.com/activities/hello-world/)
 
@@ -14,6 +22,7 @@ Once you have your own GitHub account we need to make sure you get a copy of the
 ![fork](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/fork.png)
 
 THAT IS IT! Now you will have a copy of the repo in your account. The changes that you make there are not going to affect the original repository so feel free to go crazy! Test things, break it, fix it, experiment, that is the whole purpose of this tutorial anyway.
+
 
 ## Sourcetree
 Download Sourcetree from the official source [here.](https://www.sourcetreeapp.com)
@@ -76,5 +85,11 @@ You will see that this creates a local branch in your system. You can change the
 You will see the new branch or branches in the "Branches" section of Sourcetree. For this project, you will only need the main branch. If there are other branches these are just to allow the author of this tutorial to work freely on this project while it is not complete and give you access to its finished contents via main. 
 
 8. Verify that you can make changes using Sourcetree ( YOU WILL NEED VS CODE FOR THIS)
+
+One simple way to open this project, once you have created a local copy of it in your local system is to open the "python_workspace.code-workspace" file that is it contains. 
+
+Another way is to open the entire folder where this project is contained. You might need to set up the project to run your Python code if you do it this way. To do this simply install the IntelliSense Python extension available from VS Code.
+
+![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/python%20extension.png)
 
 Make any insignificant change in any file of the project. 
