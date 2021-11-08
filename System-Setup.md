@@ -1,6 +1,6 @@
 # System Setup
 
-Quick links for the software used:
+Software download links:
 
 [Sourcetree](https://www.sourcetreeapp.com)
 
