@@ -1,5 +1,10 @@
 # System Setup
 
+Quick links for the software used:
+
+(Sourcetree)[https://www.sourcetreeapp.com]
+(Visual Studio Code)[https://code.visualstudio.com]
+
 ## Visual Studio Code
 
 Download the VS Code app from the official source [here.](https://code.visualstudio.com)
