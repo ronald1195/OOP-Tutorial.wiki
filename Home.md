@@ -10,7 +10,7 @@ I would suggest looking at some of the documents in the Wiki before you do anyth
 
 1. [Tutorial Overview](https://github.com/ronald1195/OOP-Tutorial/wiki/Tutorial-Overview)
 2. [What is GitHub?](https://github.com/ronald1195/OOP-Tutorial/wiki/What-is-Github%3F)
-3. System Setup
-4. What is Visual Studio Code?
-5. What is Sourcetree?
+3. [What is Visual Studio Code?]()
+4. [What is Sourcetree?]()
+5. [System Setup](https://github.com/ronald1195/OOP-Tutorial/wiki/System-Setup). 
 6. My first project
