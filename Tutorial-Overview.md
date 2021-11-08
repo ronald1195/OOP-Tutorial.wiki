@@ -12,7 +12,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 
 ### Lesson #1 - The Basics
 
-* [Variables and Data Types]()
+* [Variables and Data Types](https://github.com/ronald1195/OOP-Tutorial/wiki/Variables-and-Data-Types)
 * [Control Structures]()
 * [Basic Python Syntax]()
 * [Your first program]()
