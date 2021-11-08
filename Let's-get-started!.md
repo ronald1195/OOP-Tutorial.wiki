@@ -98,7 +98,7 @@ If you go to Sourcetree you will now see that the commit button shows pending ch
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/pending%20commits.png)
 
-After reviewing the changes done to the project file, commit your changes.It is not necessary to add a comment when you commit changes but it is good to start developing the skill of summarizing your changes and adding notes to the commits to make it easier for both you and your team to understand the changes made at specific points of the development cycle.
+After reviewing the changes done to the project file, commit your changes by clicking the "commit" button. It is not necessary to add a comment when you commit changes but it is good to start developing the skill of summarizing your changes and adding notes to the commits to make it easier for both you and your team to understand the changes made at specific points of the development cycle.
 
 ![](https://github.com/ronald1195/OOP-Tutorial/blob/main/Screenshots/commit%20message.png)
 
