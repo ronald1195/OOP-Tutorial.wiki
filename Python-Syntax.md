@@ -10,7 +10,6 @@ Python uses indentation to indicate a block of code. Everything that is at the s
 
 Example:
 
-`
     if 5 > 2:
         print("Five is greater than two!")
   
@@ -18,7 +17,6 @@ Example:
 
     # This is not part of the if statement
 
-`
 
 ## Variables
 
