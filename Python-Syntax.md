@@ -1,4 +1,14 @@
-``## Comments
+## Comments
+
+Single-line comment
+
+    # This is a Python Comment
+
+Multi-line comment
+
+    """
+     This is a multiline comment. Nothing in between the quotes will be executed as code. 
+    """
 
 ## Indentation
 
