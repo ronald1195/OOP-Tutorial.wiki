@@ -34,3 +34,7 @@ Los tipos de variables que tienen soporte en Python son los siguientes
 Cada uno de estos 'símbolos' (un símbolo es la definición de una variable, en este case str, int, float y list son símbolos) se consideran "protegidos". Esto quiere decir que no podemos usarlos cuando escribimos una aplicación ya que su uso esta permitido solamente dentro de la definición del lenguaje de programación. 
 
 
+### Next Section 
+:point_right: [Your first program.](https://github.com/ronald1195/OOP-Tutorial/wiki/Lesson1)
+
+
