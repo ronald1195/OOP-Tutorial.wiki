@@ -10,10 +10,11 @@ Python uses indentation to indicate a block of code. Everything that is at the s
 
 Example:
 
-`if 5 > 2:
+`
+if 5 > 2:
   print("Five is greater than two!")
   
-  # This is part of the if statement
+   This is part of the if statement
 
 # This is not part of the if statement
 
