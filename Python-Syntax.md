@@ -34,4 +34,4 @@ Variables are created at the moment they are defined and they inherit their data
 
 ### Next Section
 
-[Variables and Data Types](https://github.com/ronald1195/OOP-Tutorial/wiki/Variables-and-Data-Types)
+:point_right: [Variables and Data Types](https://github.com/ronald1195/OOP-Tutorial/wiki/Variables-and-Data-Types)
