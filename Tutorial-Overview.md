@@ -14,7 +14,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 
 * [Variables and Data Types](https://github.com/ronald1195/OOP-Tutorial/wiki/Variables-and-Data-Types)
 * [Control Structures](https://github.com/ronald1195/OOP-Tutorial/wiki/Control-Structures)
-* [Basic Python Syntax]()
+* [Basic Python Syntax](https://github.com/ronald1195/OOP-Tutorial/wiki/Python-Syntax)
 * [Your first program]()
 
 ### Lesson #2 - If Statements
