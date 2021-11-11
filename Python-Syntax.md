@@ -1,1 +1,23 @@
-#
+## Comments
+
+## Indentation
+
+Indentation refers to the spaces at the beginning of a code line.
+
+Where in other programming languages the indentation in code is for readability only, the indentation in Python is very important.
+
+Python uses indentation to indicate a block of code. Everything that is at the same indentation level is considered to have the same "scope". 
+
+Example:
+
+`if 5 > 2:
+  print("Five is greater than two!")
+  
+  # This is part of the if statement
+
+# This is not part of the if statement
+
+`
+
+## Variables
+
