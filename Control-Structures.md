@@ -17,6 +17,9 @@ Iterative control structures like `for loops` and `while loops` allow the consec
 
 It doesn't matter if you don't understand yet exactly how this works but knowing the theory of how and computers will interpret what you are trying to tell it. Computers only do what you tell them to do and nothing more, they are very precise and can't assume anything you don't efficiently state. This is why is important to understand the basics of how these machines work and how to communicate with them in the way they are expecting us to do. 
 
+
+
+
 ### Next section 
 
-[Python Syntax](https://github.com/ronald1195/OOP-Tutorial/wiki/Python-Syntax)
+:point_right: [Python Syntax](https://github.com/ronald1195/OOP-Tutorial/wiki/Python-Syntax)
