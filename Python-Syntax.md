@@ -32,4 +32,6 @@ Example:
 
 Variables are created at the moment they are defined and they inherit their data types based on the value that is assigned to them. We will learn more about this in the next section so why don't we jump to it?
 
+## Next Section
+
 [Variables and Data Types](https://github.com/ronald1195/OOP-Tutorial/wiki/Variables-and-Data-Types)
