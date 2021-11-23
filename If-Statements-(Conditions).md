@@ -2,13 +2,34 @@ Una de de las principales estructuras en cualquier lenguaje de programación son
 
 Python nos permite avaluar las siguientes condiciones lógicas.
 
-    Igualdad: a == b | is
-    Desigualdad: a != b | is not | <>
+    Igualdad: a == b
+    Desigualdad: a != b | <>
     Menor que: a < b
     Menor o igual que: a <= b
     Mayor que: a > b
     Mayor o igual que: a >= b
 
+
+Python también nos permite el uso de algunos comandos especiales cuando comparamos estructuras o por ejemple cuando revisamos el contenido de una lista o una palabra (string).
+
+
+    # Declara 2 strings
+    fullstring = "StackAbuse"
+    substring = "tack"
+
+    # Revisa si substring esta en fullstring
+    if substring in fullstring:
+        print("Found!")
+    else:
+        print("Not found!")
+
+Algunas otras palabras usadas para formar o representar una comparación lógica son:
+
+    is
+    is not
+    and 
+    or 
+   
 Cada una de estas comparaciones puede usarse de manera única o en conjunto con las demás y se espera que evalúe una expresión de manera verdadera o Falsa. Estas expresiones nos permiten no solo evaluar valores numéricos pero nos permiten usarlas para comparar estructuras y tipos de variables de una manera sencilla. 
 
 En los ejemplos previos podemos ver qué constantemente se esta comparando una variable a contra una variable b. No es necesario utilizar dos variables para utilizar alguna estructure condicional. Por ejemplo:
@@ -36,3 +57,5 @@ Este código esta usando una estructura condicional para saber si la variable qu
 
     else:
         print("my_variable has no value")
+
+Otro ejemplo
