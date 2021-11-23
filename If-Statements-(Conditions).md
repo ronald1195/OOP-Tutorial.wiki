@@ -29,6 +29,7 @@ Algunas otras palabras usadas para formar o representar una comparación lógica
     is not
     and 
     or 
+    in
    
 Cada una de estas comparaciones puede usarse de manera única o en conjunto con las demás y se espera que evalúe una expresión de manera verdadera o Falsa. Estas expresiones nos permiten no solo evaluar valores numéricos pero nos permiten usarlas para comparar estructuras y tipos de variables de una manera sencilla. 
 
