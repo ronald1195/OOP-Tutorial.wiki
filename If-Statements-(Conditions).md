@@ -2,10 +2,10 @@ Una de de las principales estructuras en cualquier lenguaje de programación son
 
 Python nos permite avaluar las siguientes condiciones lógicas.
 
-   Igualdad: a == b 
-   Desigualdad: a != b
-   Menor que: a < b
-   Menor o igual que: a <= b
-   Mayor que: a > b
-   Mayor o igual que: a >= b
+    Igualdad: a == b 
+    Desigualdad: a != b
+    Menor que: a < b
+    Menor o igual que: a <= b
+    Mayor que: a > b
+    Mayor o igual que: a >= b
 
