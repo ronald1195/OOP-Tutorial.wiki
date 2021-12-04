@@ -40,6 +40,7 @@ Follow [this link](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 Although I like the interface that Sourcetree provides sometimes setting it up can be a little challenging depending on the OS you work on or on other account-specific configurations you might need to go through. In case the setup becomes too much of a headache I want to give you another software that would allow you to use git in an easy way. This is Github's own desktop app. 
 
 This is super easy to set up so if you have issues with Sourcetree go ahead and give it a try. Here, follow this link to get the software from their official page: [Github Desktop ](https://desktop.github.com)
+
 ## Sourcetree
 Download Sourcetree from the official source [here.](https://www.sourcetreeapp.com)
 
