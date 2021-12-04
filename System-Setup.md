@@ -28,6 +28,11 @@ Once you have your own GitHub account we need to make sure you get a copy of the
 
 THAT IS IT! Now you will have a copy of the repo in your account. The changes that you make there are not going to affect the original repository so feel free to go crazy! Test things, break it, fix it, experiment, that is the whole purpose of this tutorial anyway.
 
+## Git
+
+Before you set up Sourcetree it is important that you make sure you can use git. Git is the software that tracks file changes and Sourcetere and other tools like Github desktop uses git and wrap it around a more friendly user interface. 
+
+Follow [this link](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and follow the steps to install git if necessary. 
 
 ## Sourcetree
 Download Sourcetree from the official source [here.](https://www.sourcetreeapp.com)
