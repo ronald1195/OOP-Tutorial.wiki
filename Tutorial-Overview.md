@@ -19,7 +19,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 
 ### Lesson #2 - If Statements
 
-* [Conditions]()
+* [Conditions](https://github.com/ronald1195/OOP-Tutorial/wiki/If-Statements-(Conditions))
 
 ### Lesson #3 - Loops
 
