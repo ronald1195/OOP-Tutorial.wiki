@@ -168,3 +168,5 @@ Podemos ordernar listas antes de iterarlas. sorted() nos permite hacer esto.
     1 2 3 4 5 6 7 8 9 10
     """
 
+
+Hay muchas mas maneras y formas en las que un for loop puede usarse en Python pero estas deberian de ayudarnos a entender el concepto de un for loop y a como usarlo. Cuando uno entiende este concepto es facil intuir muchas de las otras maneras en las que un loop puede usarse en este lenguaje de programación.
