@@ -20,6 +20,10 @@ Podemos iterar a travez de un range usando range(inicio , final, [recurrencia]).
     0 1 2 3 4 5 6 7 8 9
     """
 
+Notese que la variable "i" no necesita ser declarada en ningun lugar previo a su utilización en el for loop. Esto es devido a que python nos permite declarar variables dinamicamente, esto significa que no necesitamos declarar variables antes de asignarles un valor o antes de hacer eso de ellas.
+
+El nombre "i" de esta variable es algo que tu vas a poder ver en muchos otros lenguajes y por mucho programadores como un estandar para referirse al indice de un for loop. Bien prodria haber usado cualquier nombre o cualquier letra que esto no cambia la funcionalidad del loop. Es estandar usar "i" para referise a un indice y sefuir alfabeticamente con "j" , etc en el caso de que "i" ya este en uso.
+
 Podemos usar tambien dos argumentos range(inicio , final). Es importante notar que el primer argumento va a ser inclusivo y el segundo va a seguir siendo exclusivo.
 
     for i in range(1,11):
@@ -52,10 +56,10 @@ Python nos da la libertad de asignar un tercer valio a range. Este valor es opci
 
 Python nos permite iterar a travez de objetos, como listas, de manera sencilla.
 
-## For-each Loops
+## For-in Loops
 
-    numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-    for x in numeros:
+    numeros = [1,2,3,4,5,6,7,8,9,10]
+    for x in mi_lista:
         print( x )
 
     """ 
@@ -89,6 +93,67 @@ Python nos permite iterar a travez de objetos, como listas, de manera sencilla.
     while i <= 10:
         print( i )
 
+    """ 
+    Resultado:
+    1 2 3 4 5 6 7 8 9 10
+    """
 
-Las anteriores son las maneras mas comunes y basicas de iterar a traves de rangos [utilizando]
+Estas son algunas maneras tipicas y muy comunes en las que podemos utilizar loops. Python nos da la capasidad de utilizar algunas otras funciones dentro de un loop que hacen de este lenguaje muy poderoso y muy conveniente i facil de utilizar en muchas situaciones. 
+
+## Enumerate
+
+Hay ocaciones en las que iteramos por listas u otros objetos y necesitamos usar tanto el indice (posició) de un objeto como su valor. enumerate nos provee una manera sencilla de hacer esto. Es importante entender que los indices siempre van a ser base 0, osea que la primera posicion siempre va a ser 0.
+
+    mi_lista = ["carro", "casa", "perro", "otro"]
+    print("Imprimiendo Lista...")
+    for indice, valor in enumerate(mi_lista):
+        print( f"Indice: {indice} - Valor: {valor}"  )
+
+    """ 
+    Resultado:
+    Imprimiendo Lista...
+    Indice: 0 - Valor: carro
+    Indice: 1 - Valor: casa
+    Indice: 2 - Valor: perro
+    Indice: 3 - Valor: otro
+    """
+
+## Reversed
+
+La funcion reversed() revierte el orden de los valores en una listo u objeto.
+
+    mi_lista = ["carro", "casa", "perro", "otro"]
+    print("Imprimiendo Lista...")
+    for indice, valor in enumerate( reversed(mi_lista) ):
+        print( f"Indice: {indice} - Valor: {valor}"  )
+    
+    """ 
+    Resultado:
+    Imprimiendo Lista...
+    Indice: 0 - Valor: otro
+    Indice: 1 - Valor: perro
+    Indice: 2 - Valor: casa
+    Indice: 3 - Valor: carro
+    """
+
+## Pairs
+
+Algunos objetos contienen estructuras dentro de ellas como un diccionario que puede tener un conjunto de valores en pares. No vamos a entrar a detalle en diccionarios en esta seccion pero es bueno saber que podemos accesar las diferentes propiedades de una clase compleja como un diccionario usando un for loop.
+
+    pares = {"manzana":"rojo", "naranja":"naranja", "perro":3, 100:"casa"}
+    print("Imprimiendo Lista...")
+    for a, b in pares.items():
+        print( f"A: {a} - B: {b}"  )
+    
+    """ 
+    Resultado:
+    Imprimiendo Lista...
+    A: manzana - B: rojo
+    A: naranja - B: naranja
+    A: perro - B: 3
+    A: 100 - B: casa
+    """
+
+## Sorted
+
 
