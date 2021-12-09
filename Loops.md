@@ -59,7 +59,7 @@ Python nos permite iterar a travez de objetos, como listas, de manera sencilla.
 ## For-in Loops
 
     numeros = [1,2,3,4,5,6,7,8,9,10]
-    for x in mi_lista:
+    for x in numeros:
         print( x )
 
     """ 
@@ -156,4 +156,15 @@ Algunos objetos contienen estructuras dentro de ellas como un diccionario que pu
 
 ## Sorted
 
+Podemos ordernar listas antes de iterarlas. sorted() nos permite hacer esto.
+    
+    # Notese que esta lista no esta ordenada
+    numeros = [10,9,8,7,4,3,2,1,5,6]
+    for x in sorted(numeros):
+        print( x )
+    
+    """ 
+    Resultado:
+    1 2 3 4 5 6 7 8 9 10
+    """
 
