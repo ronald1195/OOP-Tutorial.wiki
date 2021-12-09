@@ -50,6 +50,8 @@ Python nos da la libertad de asignar un tercer valio a range. Este valor es opci
     -2 -4 -6 -8 -10
     """
 
+Python nos permite iterar a travez de objetos, como listas, de manera sencilla.
+
 ## For-each Loops
 
     numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
@@ -59,6 +61,26 @@ Python nos da la libertad de asignar un tercer valio a range. Este valor es opci
     """ 
     Resultado:
     1 2 3 4 5 6 7 8 9 10
+    """
+
+    # No tenemos que uasr numeros necesariamente
+    mi_lista = ["carro", "casa", "perro", "otro"]
+    for x in mi_lista:
+        print( x )
+
+    """ 
+    Resultado:
+    carro casa perro otro
+    """
+
+    # Otro ejemplo
+    palabra = "murcielago"
+    for letra in palabra:
+        print( letra )
+
+    """ 
+    Resultado:
+    m u r c i e l a g o
     """
 
 ## While Loops
