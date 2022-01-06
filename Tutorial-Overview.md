@@ -32,3 +32,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 * [Recursion](https://github.com/ronald1195/OOP-Tutorial/wiki/Loops#recursion)
 
 ### Lesson #4 - Object Oriented Programming
+
+* [What is Object-Oriented Programming?]()
+* [Object-Oriented Programming in the real world]()
+* [What is OOP?]()
