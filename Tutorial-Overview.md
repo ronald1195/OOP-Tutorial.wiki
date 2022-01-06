@@ -24,7 +24,7 @@ To get the most out of this tutorial follow the following order. I am structurin
 ### Lesson #3 - Loops
 
 * [For loops](https://github.com/ronald1195/OOP-Tutorial/wiki/Loops#for-loops)
-* [Foreach loops](https://github.com/ronald1195/OOP-Tutorial/wiki/Loops#for-in-loops)
+* [For-each loops](https://github.com/ronald1195/OOP-Tutorial/wiki/Loops#for-in-loops)
 * [While loops](https://github.com/ronald1195/OOP-Tutorial/wiki/Loops#while-loops)
 
 #### Advance Topics
