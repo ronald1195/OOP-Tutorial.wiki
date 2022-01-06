@@ -58,7 +58,7 @@ Python nos permite iterar a travez de objetos, como listas, de manera sencilla.
 
 ## For-in Loops
 
-En algunos lenguajes de programación lo que es un **For in** loop en Python se conoce como **For each** loop. La logica es la misma.
+En algunos lenguajes de programación lo que es un **"For in"** loop en Python se conoce como **"For each"** loop. La logica es la misma.
 
     numeros = [1,2,3,4,5,6,7,8,9,10]
     for x in numeros:
