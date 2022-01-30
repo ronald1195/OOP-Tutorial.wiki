@@ -172,3 +172,39 @@ Podemos ordernar listas antes de iterarlas. sorted() nos permite hacer esto.
 
 
 Hay muchas mas maneras y formas en las que un for loop puede usarse en Python pero estas deberian de ayudarnos a entender el concepto de un for loop y a como usarlo. Cuando uno entiende este concepto es facil intuir muchas de las otras maneras en las que un loop puede usarse en este lenguaje de programación.
+
+
+
+## Recursion
+
+(Recursividad) Esta es una tecnica empleadea apleamente en el campo de la informatica. Recursividad es la tecnica que consiste en una función que se llama a si misma. Por ejemplo:
+
+    # Definicion de la función
+    def correr():
+        
+        # En esta linea estamos llamando a la funcion correr dentro de si misma
+        correr()
+
+
+Si este ejemplo fuera implementado, nos dariamos cuenta que esta funcion, una vez llamada, no tiene manera de salir de si misma y termina en un loop infinito. La manera correcta de estructurar estas funciones, dada la situacion presentada en el previo ejemplo, es primero definir el punto de salida de la función recursiva.
+
+    # Definicion de la función
+    def correr(tiempo):
+        
+        # Punto de salida (Caso base - Base case)
+        if tiempo == 0:
+            return
+
+        # Llamada recursiva de la funcion
+        correr(tiempo - 1)
+
+
+La función ahora represanta la accion de correr por un tiempo determinado. Algo muy unico de la recursividad es que nos permite representar, con codigo, acciones o fenomenos naturales de una manera comprensible. El ejemplo mas basico de esto es girar una bombilla electrica hasta que esta ya no esta insertada en su connección. Es mas sencillo decir "girar hasta que la bombilla ya no esta connectada" a "girar 5 veces la bombilla" y luego tener más codigo checando si la bombilla sigue connectada o si debemos correr otro loop con definidas repeticiones. 
+
+Algo importante de entender de este concepto es que todo en un sistema de computacion tiene un costo. Hasta este punto de este tutorial no nos ha importado mucho este "costo" que conlleva una implementación, pero la recursividad presenta un problema que es importante entender. 
+
+Todos los lenguajes de programación conllevan un proceso de "traducción". A este processo de traducción se le llama compilación. Este proceso traduce todos los comandos que escribimos a otra version de codigo hasta llegar a formar señales electricas representadas por los numeros 1 y 0. Esto es codigo binario. Este es el idioma que usan todos los sistemas digitales que utilizamos. Aunque todo se translada ultimamente a codigo binario, un sistema de computacion debe primero completar el proceso de traducción y el esfuerzo o "costo" de traducir diferentes partes de un codigo es mayor en algunas partes que en otras. 
+
+Quizas en el futuro podremos dedicar mas tiempo a explicar mas acerca de estas operaciones pero por ahora nos basta con saber que cuando un programa hace una llamada a una función, el sistema utiliza mas recursos que cuando utiliza una variable. Los sistemas de computación tienen un sistema de preferencia en el cual asigna unidades de memoria dentro del sistema de una manera que las variables siempre tienen presedencia el cuestion de posicionamiento ne la memoria fisica de dicho sistema. Esto quiere decir que dentro de un programa o función el sistema siempre va a agrupar a todos los elementos internos de cada función mas cerca de el codigo que se esta ejecutando, basado en la premisa y probabilidad de que dicha función o sección del programa va a utilizar esos recursos (variables) con mas fercuencia que cualquier otro recurso. Todo esto significa simplemente que es mas facil y requiere menos recursos (menos tiempo y menos esfuerzo) utilizar una variable local como lo hace un for loop a cuando utilizamos una funcion que tiene que buscar la definición de si misma o de cualquier otra función dentro de la memoria del sistema. 
+
+En resumen, usar recursividad no es la manera mas "efectiva" de escribir un loop, pero este costo es muchas veces aceptado a costa de lo sencillo que es expresar en codigo un sistema complejo de acciones que deben ocurrir en forma repatitiva y la habilidad de expresar un fenomeno complejo en más pequeñas y sencillas versiones de este problema. 
